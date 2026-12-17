@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página de Vendas — Plataforma da Moda Modesta</title>
+  <meta name="author" content="Plataforma da Moda Modesta">
+  <meta name="description" content="Lista de Fornecedores de Moda Modesta: fabricantes selecionados por Daniela, acesso vitalício e bônus exclusivos.">
+  <meta property="og:title" content="Página de Vendas — Plataforma da Moda Modesta">
+  <meta property="og:description" content="Conheça a Lista de Fornecedores de Moda Modesta e os fabricantes selecionados por Daniela.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/a9bdbd0a3eede2c962dc720ee36f5ad3_1796919660791.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Página de Vendas — Plataforma da Moda Modesta">
+  <meta name="twitter:description" content="Conheça a Lista de Fornecedores de Moda Modesta e os fabricantes selecionados por Daniela.">
+  <meta name="twitter:image" content="images/a9bdbd0a3eede2c962dc720ee36f5ad3_1796919660791.png">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --text: #1f1d1b;
+      --muted: #66615b;
+      --accent: #8c5a3c;
+      --accent-dark: #6f442b;
+      --border: #e8e2da;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .btn {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .script-accent {
+      font-family: 'Great Vibes', cursive;
+      color: var(--accent);
+      font-size: 1.85rem;
+      font-weight: 400;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 14px 24px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .hero {
+      padding: 56px 0;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 3.6vw, 2.75rem);
+      line-height: 1.2;
+      margin: 8px 0 16px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin-bottom: 24px;
+    }
+
+    .hero img,
+    .card img,
+    .catalog-grid img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--radius);
+    }
+
+    section {
+      padding: 48px 0;
+    }
+
+    .section-title {
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin: 12px 0 6px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .offer-box {
+      background: var(--surface);
+      border: 2px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 36px 24px;
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .offer-box p {
+      color: var(--muted);
+      margin: 12px 0 24px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Plataforma da Moda Modesta</a>
+      <a href="#oferta" class="btn">Garantir Acesso</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <span class="script-accent">por Daniela</span>
+        <h1>Lista de Fornecedores de Moda Modesta com Acesso Vitalício</h1>
+        <p>Fabricantes selecionados, categorias organizadas e materiais prontos para você abastecer sua loja com margem e segurança.</p>
+        <a href="#oferta" class="btn">Quero Acessar a Lista</a>
+      </div>
+      <div>
+        <img src="images/daniela.jpg" alt="Daniela — Plataforma da Moda Modesta">
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Como Funciona a Plataforma</h2>
+      <div class="grid-2">
+        <article class="card">
+          <img src="images/daniela-apresentacao.jpg" alt="Apresentação da lista de fornecedores">
+          <h3>Curadoria Direta</h3>
+          <p>Fornecedores avaliados com foco em moda modesta, qualidade de tecido e reposição constante.</p>
+        </article>
+        <article class="card">
+          <img src="images/categorias-lista.jpg" alt="Categorias organizadas na lista">
+          <h3>Categorias Organizadas</h3>
+          <p>Encontre rapidamente fabricantes por segmento sem perder tempo filtrando contatos soltos.</p>
+        </article>
+        <article class="card">
+          <img src="images/pdf-lista.jpg" alt="Lista em PDF e acesso vitalício">
+          <h3>Acesso Vitalício + PDF</h3>
+          <p>Consulte quando quiser, com estrutura prática para negociar e montar seus pedidos.</p>
+        </article>
+        <article class="card">
+          <img src="images/daniela.jpg" alt="Bônus exclusivos da plataforma">
+          <h3>Bônus Exclusivos</h3>
+          <p>Conteúdos complementares para acelerar suas vendas e estruturar seu estoque.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section
